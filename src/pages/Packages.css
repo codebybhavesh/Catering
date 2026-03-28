@@ -1,0 +1,69 @@
+.packages-page {
+  animation: fadeIn 0.5s ease;
+}
+
+.package-catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2.5rem;
+}
+
+.package-card-large {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card-img-large {
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.price-tag {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background-color: var(--primary);
+  color: white;
+  padding: 0.5rem 1rem;
+  font-weight: 700;
+  font-size: 1.25rem;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.price-tag span {
+  font-size: 0.875rem;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+.card-content-large {
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-content-large h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.card-content-large .description {
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.card-content-large .features ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.block {
+  display: block;
+}

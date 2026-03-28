@@ -1,0 +1,5 @@
+src/components/Footer.tsx(2,31): error TS2305: Module '"lucide-react"' has no exported member 'Instagram'.
+src/components/Footer.tsx(2,42): error TS2305: Module '"lucide-react"' has no exported member 'Facebook'.
+src/components/Footer.tsx(2,52): error TS2305: Module '"lucide-react"' has no exported member 'Twitter'.
+src/pages/Booking.tsx(3,37): error TS6133: 'IndianRupee' is declared but its value is never read.
+src/pages/Packages.tsx(2,17): error TS6133: 'Info' is declared but its value is never read.
